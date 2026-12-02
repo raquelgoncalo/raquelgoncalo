@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="SQLAlchemy">
+  <title>SQLAlchemy</title>
+  <rect width="54" height="54" rx="11" fill="#242938"/>
+  <g fill="none" stroke="#FF8279" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="27" cy="13" rx="11" ry="4"/><path d="M16 13v16c0 2.3 5 4 11 4s11-1.7 11-4V13M16 21c0 2.3 5 4 11 4s11-1.7 11-4"/></g>
+  <text x="27" y="45" font-family="DejaVu Sans, Arial, sans-serif" font-size="6" font-weight="700" letter-spacing=".25" fill="#F1F3FA" text-anchor="middle">SQLALCHEMY</text>
+</svg>

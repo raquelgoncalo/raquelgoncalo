@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="n8n">
+  <title>n8n</title>
+  <rect width="54" height="54" rx="11" fill="#242938"/>
+  <g fill="none" stroke="#FF91A6" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21h7c5 0 5-7 10-7h2m-13 7c5 0 5 7 10 7h3"/><circle cx="13" cy="21" r="4"/><circle cx="40" cy="14" r="4"/><circle cx="40" cy="28" r="4"/></g>
+  <text x="27" y="45" font-family="DejaVu Sans, Arial, sans-serif" font-size="6" font-weight="700" letter-spacing=".25" fill="#F1F3FA" text-anchor="middle">N8N</text>
+</svg>

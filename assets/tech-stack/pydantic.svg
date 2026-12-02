@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="Pydantic">
+  <title>Pydantic</title>
+  <rect width="54" height="54" rx="11" fill="#242938"/>
+  <g fill="none" stroke="#FF89AE" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m27 8 13 8-5 15H19l-5-15 13-8Z"/><path d="m21 20 4 4 8-8"/></g>
+  <text x="27" y="45" font-family="DejaVu Sans, Arial, sans-serif" font-size="6" font-weight="700" letter-spacing=".25" fill="#F1F3FA" text-anchor="middle">PYDANTIC</text>
+</svg>

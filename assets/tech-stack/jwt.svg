@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="JWT">
+  <title>JWT</title>
+  <rect width="54" height="54" rx="11" fill="#242938"/>
+  <g fill="none" stroke="#C7AEFF" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M27 8 39 13v7c0 6-5 11-12 14-7-3-12-8-12-14v-7l12-5Z"/><path d="m22 21 3 3 7-7"/></g>
+  <text x="27" y="45" font-family="DejaVu Sans, Arial, sans-serif" font-size="6" font-weight="700" letter-spacing=".25" fill="#F1F3FA" text-anchor="middle">JWT</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="APIs REST">
+  <title>APIs REST</title>
+  <rect width="54" height="54" rx="11" fill="#242938"/>
+  <g fill="none" stroke="#78C6FF" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m20 13-7 7 7 7m14-14 7 7-7 7m-4-16-6 18"/></g>
+  <text x="27" y="45" font-family="DejaVu Sans, Arial, sans-serif" font-size="6" font-weight="700" letter-spacing=".25" fill="#F1F3FA" text-anchor="middle">REST API</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="Render">
+  <title>Render</title>
+  <rect width="54" height="54" rx="11" fill="#242938"/>
+  <g fill="none" stroke="#94E5AB" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M15 26h24a5 5 0 0 0 0-10 8 8 0 0 0-15-2 6 6 0 0 0-9 4 4 4 0 0 0 0 8Z"/><path d="M27 30v4m-4-1 4-3 4 3"/></g>
+  <text x="27" y="45" font-family="DejaVu Sans, Arial, sans-serif" font-size="6" font-weight="700" letter-spacing=".25" fill="#F1F3FA" text-anchor="middle">RENDER</text>
+</svg>
